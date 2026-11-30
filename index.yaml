@@ -3,9 +3,9 @@ entries:
   valkey-operator:
   - apiVersion: v2
     appVersion: v0.1.22
-    created: "2026-11-30T16:35:11.994759049Z"
+    created: "2026-11-30T16:45:28.912993774Z"
     description: A Helm chart for https://github.com/sap/valkey-operator
-    digest: 0c4323bf4b07ff3f72a340c64334773d35bec7c8b7075bc161537a228de318c1
+    digest: 561f4c0fca8a4e1d2a57fd7c4f5ff17acb8c578454f451c430b70206455edf19
     name: valkey-operator
     sources:
     - https://github.com/SAP/valkey-operator-helm
@@ -351,4 +351,4 @@ entries:
     urls:
     - https://github.com/SAP/valkey-operator-helm/releases/download/0.1.0/valkey-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-30T16:35:11.992602846Z"
+generated: "2026-11-30T16:45:28.91114577Z"
